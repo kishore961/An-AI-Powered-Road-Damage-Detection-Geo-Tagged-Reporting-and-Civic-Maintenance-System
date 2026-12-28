@@ -1,116 +1,95 @@
 # 🚧 AI-POWERED ROAD DAMAGE DETECTION, GEO-TAGGED REPORTING AND CIVIC MAINTENANCE SYSTEM
 
-## 📌 Project Title
 
-**AI-Powered Road Damage Detection, Geo-Tagged Reporting and Civic Maintenance System**
-
-## 📖 Project Overview
 
 The **AI-Powered Road Damage Detection, Geo-Tagged Reporting and Civic Maintenance System** detects road damages such as potholes, cracks, and surface defects using **Artificial Intelligence and Computer Vision techniques**. It helps citizens and local authorities identify damaged roads, report road issues, and monitor maintenance activities.
 
 The system analyzes uploaded road images using AI algorithms, identifies road damage, and captures geographical locations using GPS coordinates. It provides an efficient platform for reporting road damages, tracking complaints, and managing road maintenance activities.
 
-## ❗ Problem Statement
 
-Road damages such as potholes and cracks can cause road accidents, vehicle damage, and traffic congestion. Traditional road inspection and complaint reporting methods are time-consuming and depend heavily on manual identification. Tracking damaged road locations and monitoring repair activities can also be difficult.
 
-This project aims to develop an **intelligent system** that automatically detects road damages using AI and Computer Vision techniques, records geographical locations, and provides an efficient platform for road damage reporting and maintenance management.
-
-## 🎯 Project Objectives
-
-- Automatically detect potholes and road cracks using AI.
-- Analyze road images using Computer Vision techniques.
-- Identify damaged road locations using GPS coordinates.
-- Allow users to upload or capture road images.
-- Provide geo-tagged road damage reporting.
-- Monitor road damage complaints and maintenance activities.
-- Reduce manual road inspection efforts.
-- Improve road safety and maintenance management.
 
 ## 🛠️ Technologies Used
-
-- **Frontend:** React 18, HTML, CSS, Bootstrap 5, JavaScript
+- **Frontend:** React 18, Vite, HTML, CSS, Bootstrap 5, JavaScript
 - **Backend:** Python, FastAPI
 - **Database:** PostgreSQL
 - **AI/ML:** YOLOv8, OpenCV, Scikit-learn
-- **Image Processing:** OpenCV
-- **Maps and GPS:** OpenStreetMap, GPS Geolocation API
+- **Maps & GPS:** OpenStreetMap, Leaflet, GPS Geolocation API
 - **Image Storage:** Cloudinary
-- **Version Control:** Git & GitHub
+- **Tools:** VS Code, Git, GitHub
 
-## 👥 User Identification
-
-### 👨‍💼 Admin
-
-- Manage user accounts.
-- View road damage reports.
-- Monitor AI detection results.
-- Manage road maintenance activities.
-- Update complaint status.
-- Generate and view reports.
-
-### 👤 User
-
-- Register and login.
-- Manage profile details.
+## ✨ Features
+- AI-based pothole and road crack detection.
 - Upload or capture road images.
-- Detect road damages using AI.
-- Submit geo-tagged road reports.
-- View report status.
-- Track road repair progress.
+- Automatic GPS location detection.
+- Interactive map showing damaged road locations.
+- Road damage reporting and complaint tracking.
+- Damage type and severity classification.
+- User and Admin dashboards.
+- Maintenance status updates.
 
-## 📦 Module Identification
+## ⚙️ How It Works
+1. User registers and logs in.
+2. Captures or uploads a road image.
+3. GPS captures the geographical location.
+4. OpenCV processes the image.
+5. YOLOv8 detects road damages.
+6. System identifies damage type and severity.
+7. User submits a geo-tagged report.
+8. Admin reviews reports and manages maintenance.
+9. Users track repair progress.
 
-### Module 1: User Management
+## 📚 What I Learned
+- React frontend development.
+- Python and FastAPI backend development.
+- YOLOv8 object detection.
+- Image processing using OpenCV.
+- PostgreSQL database integration.
+- REST API development and integration.
+- JWT authentication.
+- GPS and interactive map integration.
+- Git and GitHub project management.
+- Building real-world AI/ML applications.
 
-**Purpose:** Manages user registration, login, and profile details.
+## 🚀 How to Run the Project
 
-**Functions:**
-- User Registration
-- User Login
-- Profile Management
-- Authentication
-- Logout
+**Prerequisites:** Python 3.12, Node.js, npm, PostgreSQL and Git.
 
-### Module 2: Road Image and Geo-Tagged Data Management
+**1. Clone the repository**
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd roadcare
+```
 
-**Purpose:** Collects and manages road images and geographical information required for road damage detection.
+**2. Start the Backend**
+```bash
+cd backend
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+python -m uvicorn app.main:app --reload
+```
 
-**Functions:**
-- Capture Road Images
-- Upload Road Images
-- Capture GPS Coordinates
-- Store Location Details
-- View Road Damage Records
-- Manage Uploaded Images
+**3. Start the Frontend**
 
-### Module 3: AI-Based Road Damage Detection
+Open a new terminal:
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
-**Purpose:** Detects road damages such as potholes and cracks using Artificial Intelligence and Computer Vision algorithms.
+**4. Access the Application**
+- Frontend: http://localhost:5173
+- Backend: http://127.0.0.1:8000
+- API Docs: http://127.0.0.1:8000/docs
 
-**Functions:**
-- Image Preprocessing
-- Feature Extraction
-- Road Damage Detection using YOLOv8
-- Pothole and Crack Identification
-- Damage Severity Classification
-- Display Detection Results
+**Note:** Configure PostgreSQL credentials and required environment variables before starting the backend. Run the database schema or migrations as required by the project.
 
-### Module 4: Reports and Administration
+## 🎥 Project Demo Video
 
-**Purpose:** Provides reports and administrative controls for managing road damage complaints and maintenance activities.
+▶️ [Watch RoadCare AI Demo](YOUR_VIDEO_LINK_HERE)
 
-**Functions:**
-- View Road Damage Reports
-- Generate Reports
-- Manage Users
-- Monitor AI Detection Results
-- Manage Road Maintenance Activities
-- Update Complaint Status
-- System Monitoring
 
----
 
-## 🚀 Project Goal
 
-To develop an intelligent, AI-powered road monitoring system that automatically detects road damages, identifies their geographical locations, and supports efficient civic maintenance and road safety.
