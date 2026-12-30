@@ -1,0 +1,34 @@
+# ============================================================
+# RoadCare AI - Backend Requirements (Phases 2–9)
+# Installed inside backend/.venv using Python 3.12
+# ============================================================
+
+# Database & ORM (Phase 2)
+SQLAlchemy>=2.0.35,<2.1
+psycopg[binary]>=3.2.3,<4.0
+pydantic>=2.9.2,<3.0
+pydantic-settings>=2.6.0,<3.0
+python-dotenv>=1.0.1,<2.0
+
+# FastAPI & API Server (Phase 3)
+fastapi>=0.115.0,<1.0
+uvicorn[standard]>=0.32.0,<1.0
+python-multipart>=0.0.12,<1.0
+
+# Authentication & Security (Phase 4)
+pwdlib[argon2]>=0.2.1
+PyJWT>=2.9.0,<3.0
+email-validator>=2.2.0,<3.0
+
+# Image Storage (Phase 7)
+cloudinary>=1.41.0,<2.0
+
+# AI / Computer Vision (Phase 9)
+opencv-python-headless>=4.10.0,<5.0
+numpy>=1.26.0,<3.0
+
+# Install these ONLY when deploying trained road_damage_yolov8.pt weights
+# (see ai_training/TRAINING_GUIDE.md):
+# ultralytics>=8.3.0
+# torch>=2.4.0
+# scikit-learn>=1.5.0

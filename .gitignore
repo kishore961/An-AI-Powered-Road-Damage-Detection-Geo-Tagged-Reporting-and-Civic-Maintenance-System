@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/.venv/
+backend/venv/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables & secrets (NEVER commit real secrets)
+.env
+backend/.env
+frontend/.env
+*.local
+
+# Uploaded road images & AI artifacts
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/models_weights/*.pt
+backend/models_weights/*.onnx
+!backend/models_weights/README.md
+ai_training/datasets/
+ai_training/runs/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+*.log
+npm-debug.log*
+
+# IDEs, local agent runtimes & OS
+.vscode/
+.idea/
+.github/modernize/
+.DS_Store
+Thumbs.db
+
+# Test coverage
+htmlcov/
+.coverage
