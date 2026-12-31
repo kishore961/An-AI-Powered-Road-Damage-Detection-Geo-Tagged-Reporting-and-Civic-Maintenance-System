@@ -1,12 +1,9 @@
-# RoadCare AI
+#🚧 RoadCare AI
 
 **AI-Powered Road Damage Detection, Geo-Tagged Reporting and Civic Maintenance System**
 
-A full-stack smart-city web application that enables citizens to report potholes, cracks, and road surface defects with real GPS coordinates and AI-assisted detection, while giving municipal administrators verification, maintenance tracking, audit logging, and analytics tools.
+An intelligent road monitoring system that detects potholes and road cracks using AI, captures geographical locations, and helps citizens report road damage and track maintenance activities.
 
----
-
-# 🚧 RoadCare AI
 
 ## 🛠️ Technologies Used
 - **Frontend:** React 18, Vite, HTML, CSS, Bootstrap 5, JavaScript
